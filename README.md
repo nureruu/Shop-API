@@ -1,10 +1,10 @@
 # Shop API
 
-Учебный backend-проект, который я разрабатывала во время обучения на курсах по Backend-разработке.
+An educational backend project I built during a backend development course.
 
-Проект представляет собой API для интернет-магазина. В процессе работы я изучала и применяла Django, Django REST Framework, работу с базой данных, авторизацию пользователей, Docker и другие инструменты backend-разработки.
+The project is a REST API for an online store. While working on it, I learned and applied Django, Django REST Framework, database operations, user authentication, Docker, and other backend development tools.
 
-## Стек
+## Tech Stack
 
 * Python
 * Django
@@ -17,38 +17,38 @@
 * JWT
 * REST API
 
-## Основные части проекта
+## Core Modules
 
 ### Users
 
-Работа с пользователями и авторизацией:
+User management and authentication:
 
-* регистрация пользователей;
-* авторизация;
-* JWT-токены;
-* подтверждение регистрации;
-* кастомная модель пользователя;
-* права доступа;
-* работа с профилем пользователя.
+* user registration;
+* authentication;
+* JWT tokens;
+* registration confirmation;
+* custom user model;
+* permissions;
+* user profile management.
 
 ### Products
 
-Работа с товарами:
+Product management:
 
-* создание и получение товаров;
-* просмотр информации о товаре;
-* категории;
-* отзывы;
-* работа с товарами пользователя;
-* разграничение прав доступа.
+* creating and retrieving products;
+* viewing product details;
+* categories;
+* reviews;
+* managing a user's products;
+* access control.
 
 ### API
 
-Проект построен по принципам REST API.
+Built around REST API principles.
 
-В процессе разработки я работала с:
+During development, I worked with:
 
-* HTTP-запросами;
+* HTTP requests;
 * JSON;
 * serializers;
 * views;
@@ -58,75 +58,11 @@
 
 ## Docker
 
-Для запуска проекта использовала Docker и Docker Compose.
+Used Docker and Docker Compose to run the project.
 
-В проекте настроены отдельные сервисы для приложения, базы данных и дополнительных компонентов.
+The configuration defines separate services for the application, database, and supporting components.
 
-Запуск:
+Run:
 
 ```bash
 docker compose up --build
-```
-
-## Локальный запуск
-
-Клонировать репозиторий:
-
-```bash
-git clone https://github.com/nureruu/6_month.git
-cd 6_month
-```
-
-Создать виртуальное окружение:
-
-```bash
-python -m venv venv
-```
-
-Активировать его:
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/macOS:
-
-```bash
-source venv/bin/activate
-```
-
-Установить зависимости:
-
-```bash
-pip install -r requirements.txt
-```
-
-Применить миграции:
-
-```bash
-python manage.py migrate
-```
-
-Запустить сервер:
-
-```bash
-python manage.py runserver
-```
-
-## Что я изучила на этом проекте
-
-Работая над проектом во время backend-курса, я получила практический опыт работы с Django и REST API, научилась создавать модели и API endpoints, работать с авторизацией и правами доступа, подключать базу данных и использовать Docker.
-
-Также в процессе разработки сталкивалась с ошибками настройки окружения, зависимостями и подключением отдельных сервисов, поэтому научилась самостоятельно искать причины ошибок и исправлять их.
-
-## Для чего создан проект
-
-Проект является учебным и был создан для закрепления навыков, полученных во время обучения на Backend-курсах.
-
-## Автор
-
-**Асанова Нурпери**
-
-GitHub: https://github.com/nureruu
